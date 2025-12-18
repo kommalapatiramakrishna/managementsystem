@@ -1,0 +1,16 @@
+{
+  "name": "event-management-app",
+  "version": "1.0.0",
+  "description": "Full-stack MERN event management application",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "start.bat",
+    "server": "node server/server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
